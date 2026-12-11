@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEON//BREACH</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="NEON BREACH 3D adventure game"></canvas>
+
+    <div id="hud" class="hidden">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark"></span> NEON//BREACH</div>
+        <div class="objective">OBJECTIVE <strong id="objectiveText">RESTORE 3 CORE SHARDS</strong></div>
+        <div class="sector">SECTOR <strong>CYBERGRID-07</strong></div>
+      </header>
+
+      <aside class="mission">
+        <div class="micro">ACTIVE CONTRACT</div>
+        <h1>GHOST IN THE GRID</h1>
+        <div class="progress-row">
+          <span>CORE SHARDS</span>
+          <strong id="shardCount">0 / 3</strong>
+        </div>
+        <div class="progress"><i id="shardProgress"></i></div>
+      </aside>
+
+      <aside class="stats">
+        <div class="stat health">
+          <div><span>INTEGRITY</span><strong id="healthText">100</strong></div>
+          <div class="bar"><i id="healthBar"></i></div>
+        </div>
+        <div class="stat energy">
+          <div><span>CHARGE</span><strong id="energyText">100</strong></div>
+          <div class="bar"><i id="energyBar"></i></div>
+        </div>
+      </aside>
+
+      <div id="crosshair"><i></i><b></b></div>
+      <div id="interaction">HOLD <kbd>E</kbd> TO ACCESS</div>
+
+      <div id="radar">
+        <canvas id="radarCanvas" width="180" height="180"></canvas>
+        <span>N</span>
+      </div>
+
+      <div class="controls">
+        <span><kbd>WASD</kbd> MOVE</span>
+        <span><kbd>SHIFT</kbd> SPRINT</span>
+        <span><kbd>MOUSE</kbd> AIM</span>
+        <span><kbd>E</kbd> ACTIVATE</span>
+      </div>
+    </div>
+
+    <div id="title">
+      <div class="title-grid"></div>
+      <main class="title-content">
+        <div class="eyebrow"><i></i> BLACKSITE NETWORK // 2097</div>
+        <h1>NEON<span>//</span>BREACH</h1>
+        <p>THE GRID IS DYING. YOU ARE THE LAST SIGNAL.</p>
+        <button id="startButton">ENTER THE GRID <b>→</b></button>
+      </main>
+      <div class="title-footer">
+        <span>SYS:// ONLINE</span>
+        <span>BUILD 09.77</span>
+      </div>
+    </div>
+
+    <div id="message"></div>
+    <div id="damage"></div>
+
+    <div id="touchControls">
+      <div id="joystick"><i></i></div>
+      <button id="touchAction">ACT</button>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
