@@ -1,7 +1,7 @@
 # ai-game
 # NEON//BREACH
 
-A no-dependency 3D cyberpunk adventure game for the browser.
+A no-dependency 3D cyberpunk adventure game for the browser. The complete game is contained in `index.html`.
 
 ## Play
 
